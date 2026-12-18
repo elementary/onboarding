@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: io.elementary.onboarding\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-10-20 19:02+0000\n"
-"PO-Revision-Date: 2026-11-27 21:04+0000\n"
+"PO-Revision-Date: 2026-12-18 20:45+0000\n"
 "Last-Translator: Davit Yedigaryan <davit.yedigaryan.1993@gmail.com>\n"
 "Language-Team: Armenian <https://l10n.elementaryos.org/projects/installer/"
 "onboarding/hy/>\n"
@@ -118,15 +118,15 @@ msgstr "Ետնանկարի վրա երկրորդական սեղմումով"
 
 #: src/Views/GuestView.vala:10
 msgid "This temporary session will be reset when you log out."
-msgstr "Այս ժամանակավոր աշխատաշրջանը կվերակայվի, երբ դուրս գաք։"
+msgstr "Այս ժամանակավոր սեսիան կվերակայվի, երբ դուրս գաք։"
 
 #: src/Views/GuestView.vala:12
 msgid "Guest Session"
-msgstr "Հյուրի աշխատաշրջան"
+msgstr "Հյուրի սեսիա"
 
 #: src/Views/GuestView.vala:19
 msgid "All data created during this session will be deleted"
-msgstr "Այս աշխատաշրջանում ստեղծված բոլոր տվյալները կջնջվեն"
+msgstr "Այս սեսիայում ստեղծված բոլոր տվյալները կջնջվեն"
 
 #: src/Views/GuestView.vala:25
 msgid "Settings will be reset to defaults"
