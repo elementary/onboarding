@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: extra\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-20 19:02+0000\n"
+"POT-Creation-Date: 2026-12-31 13:27+0000\n"
 "PO-Revision-Date: 2021-03-21 22:19+0000\n"
 "Last-Translator: Shukrullo Turgunov <shookrullo@gmail.com>\n"
 "Language-Team: Uzbek <https://l10n.elementary.io/projects/installer/"
@@ -28,6 +28,10 @@ msgstr "Assalomu alaykum"
 #: data/onboarding.metainfo.xml.in:12
 msgid "Change common settings on first-run"
 msgstr "Birinchi ishga tushirishda umumiy parametrlarni belgilang"
+
+#: data/onboarding.metainfo.xml.in:14
+msgid "Onboarding assists users during their first log in to the session."
+msgstr ""
 
 #: data/onboarding.metainfo.xml.in:49
 msgid "elementary, Inc."
