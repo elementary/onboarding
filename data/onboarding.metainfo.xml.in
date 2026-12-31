@@ -11,7 +11,7 @@
   <name>Welcome</name>
   <summary>Change common settings on first-run</summary>
   <description>
-    <p></p>
+    <p>Onboarding assists users during their first log in to the session.</p>
   </description>
 
   <screenshots>
