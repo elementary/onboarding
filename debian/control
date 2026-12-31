@@ -2,7 +2,7 @@ Source: io.elementary.onboarding
 Section: x11
 Priority: extra
 Maintainer: elementary <builds@elementary.io>
-Build-Depends: debhelper (>= 10.5.1),
+Build-Depends: debhelper-compat (= 13),
                libadwaita-1-dev (>= 1.4.0),
                libgranite-9-dev,
                libgtk-4-dev,
