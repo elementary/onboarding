@@ -8,25 +8,25 @@ io.elementary.onboarding (8.0.4) noble; urgency=medium
 
   * Release 8.0.4 (#264)
 
- -- elementary, Inc. <builds@elementary.io>  Tue, 25 Nov 2025 23:40:59 +0000
+ -- elementary <builds@elementary.io>  Tue, 25 Nov 2025 23:40:59 +0000
 
 io.elementary.onboarding (8.0.3) noble; urgency=medium
 
   * Release 8.0.3 (#251)
 
- -- elementary, Inc. <builds@elementary.io>  Thu, 12 Dec 2024 23:03:06 +0000
+ -- elementary <builds@elementary.io>  Thu, 12 Dec 2024 23:03:06 +0000
 
 io.elementary.onboarding (8.0.2) noble; urgency=medium
 
   * Release 8.0.2 (#247)
 
- -- elementary, Inc. <builds@elementary.io>  Wed, 23 Oct 2024 18:01:01 +0000
+ -- elementary <builds@elementary.io>  Wed, 23 Oct 2024 18:01:01 +0000
 
 io.elementary.onboarding (8.0.1) noble; urgency=medium
 
   * Release 8.0.1 (#245)
 
- -- elementary, Inc. <builds@elementary.io>  Tue, 22 Oct 2024 18:56:16 +0000
+ -- elementary <builds@elementary.io>  Tue, 22 Oct 2024 18:56:16 +0000
 
 io.elementary.onboarding (8.0.0) noble; urgency=medium
 
@@ -58,7 +58,7 @@ io.elementary.onboarding (7.0.1) bionic; urgency=medium
   * Update pot files
   * Bind number of days to setting (#176)
 
- -- elementary, Inc. <builds@elementary.io>  Fri, 21 Oct 2022 22:10:28 +0000
+ -- elementary <builds@elementary.io>  Fri, 21 Oct 2022 22:10:28 +0000
 
 io.elementary.onboarding (7.0.0) bionic; urgency=medium
 
@@ -83,7 +83,7 @@ io.elementary.onboarding (7.0.0) bionic; urgency=medium
   * Improve Code Style (#153)
   * l10n: Correctly setup the locales (#147)
 
- -- elementary, Inc. <builds@elementary.io>  Thu, 19 May 2022 20:27:42 +0000
+ -- elementary <builds@elementary.io>  Thu, 19 May 2022 20:27:42 +0000
 
 io.elementary.onboarding (6.1.0) bionic; urgency=medium
 
@@ -94,7 +94,7 @@ io.elementary.onboarding (6.1.0) bionic; urgency=medium
   * EarlyAccessView: remove outdated copy specific to OS 6 (#144)
   * LINGUAS: Add Punjabi (#139)
 
- -- elementary, Inc. <builds@elementary.io>  Tue, 23 Nov 2021 21:24:26 +0000
+ -- elementary <builds@elementary.io>  Tue, 23 Nov 2021 21:24:26 +0000
 
 io.elementary.onboarding (6.0.0) bionic; urgency=medium
 
@@ -130,7 +130,7 @@ io.elementary.onboarding (6.0.0) bionic; urgency=medium
   * Port to libhandy-1 (#95)
   * Replace Travis with GitHub CI (#97)
 
- -- elementary, Inc. <builds@elementary.io>  Wed, 14 Jul 2021 19:20:58 +0000
+ -- elementary <builds@elementary.io>  Wed, 14 Jul 2021 19:20:58 +0000
 
 io.elementary.onboarding (1.2.1) bionic; urgency=medium
 
@@ -140,7 +140,7 @@ io.elementary.onboarding (1.2.1) bionic; urgency=medium
   * Add 128px icon (#93)
   * MainWindow: lookup schemas recursive (#91)
 
- -- elementary, Inc. <builds@elementary.io>  Thu, 28 May 2020 18:56:34 +0000
+ -- elementary <builds@elementary.io>  Thu, 28 May 2020 18:56:34 +0000
 
 io.elementary.onboarding (1.2.0) bionic; urgency=medium
 
@@ -150,7 +150,7 @@ io.elementary.onboarding (1.2.0) bionic; urgency=medium
   * Update translation template
   * Add a unique icon (#82)
 
- -- elementary, Inc. <builds@elementary.io>  Wed, 01 Apr 2020 23:58:15 +0000
+ -- elementary <builds@elementary.io>  Wed, 01 Apr 2020 23:58:15 +0000
 
 io.elementary.onboarding (1.1.0) bionic; urgency=medium
 
@@ -174,7 +174,7 @@ io.elementary.onboarding (1.1.0) bionic; urgency=medium
   * Delete FUNDING.yml
   * Get OS logo from os-release (#64)
 
- -- elementary, Inc. <builds@elementary.io>  Fri, 15 Nov 2019 20:57:24 +0000
+ -- elementary <builds@elementary.io>  Fri, 15 Nov 2019 20:57:24 +0000
 
 io.elementary.onboarding (1.0.1) bionic; urgency=medium
 
