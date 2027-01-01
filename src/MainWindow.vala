@@ -58,7 +58,9 @@ public class Onboarding.MainWindow : Gtk.ApplicationWindow, PantheonWayland.Exte
          */
         var early_access = false;
         string? os_version = Environment.get_os_info (OsInfoKey.VERSION);
-        if (os_version != null) {
+        if (os_version == null) {
+            warning ("Failed to get VERSION info, assuming not on Early Access.");
+        } else {
             if ("Early Access" in os_version) {
                 early_access = true;
             }
