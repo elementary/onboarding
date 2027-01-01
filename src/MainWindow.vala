@@ -51,27 +51,15 @@ public class Onboarding.MainWindow : Gtk.ApplicationWindow, PantheonWayland.Exte
         navigation_view.add (welcome_view);
         pages.append (welcome_view);
 
-        // Always show Early Access view on pre-release builds
-        var early_access = false;
-        var apt_sources = File.new_for_path ("/etc/apt/sources.list.d/elementary.list");
-        try {
-            var @is = apt_sources.read ();
-            var dis = new DataInputStream (@is);
-
-            if ("daily" in dis.read_line ()) {
-                early_access = true;
-            }
-        } catch (Error e) {
-            critical ("Couldn't read apt sources: %s", e.message);
-        }
-
         var guest_session = Environment.get_user_name ().has_prefix ("guest-");
         if (guest_session || Posix.isatty (Posix.STDIN_FILENO)) {
             var guest_view = new GuestView ();
             pages.append (guest_view);
         }
 
+        var early_access = get_is_early_access ();
         if (early_access) {
+            // Always show Early Access view on pre-release builds
             var early_access_view = new EarlyAccessView ();
             pages.append (early_access_view);
         }
@@ -171,5 +159,20 @@ public class Onboarding.MainWindow : Gtk.ApplicationWindow, PantheonWayland.Exte
         }
 
         navigation_view.push (finish_view);
+    }
+
+    private static bool get_is_early_access () {
+        /*
+         * Check for the VERSION field of /etc/os-release.
+         * on pre-release builds it results like "9 Early Access",
+         * otherwise like "8.1".
+         */
+        string? os_version = Environment.get_os_info (OsInfoKey.VERSION);
+        if (os_version == null) {
+            warning ("Failed to get VERSION info, assuming not on Early Access.");
+            return false;
+        }
+
+        return ("Early Access" in os_version);
     }
 }
